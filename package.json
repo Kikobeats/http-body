@@ -2,7 +2,7 @@
   "name": "http-body",
   "description": "Parse an HTTP request body stream into text, JSON, Buffer, or URL-encoded form data.",
   "homepage": "https://github.com/Kikobeats/http-body",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "main": "src/index.js",
   "author": {
     "email": "josefrancisco.verdu@gmail.com",
