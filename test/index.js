@@ -5,7 +5,7 @@ const { randomBytes } = require('crypto')
 const { createServer } = require('http')
 const bytes = require('bytes')
 const test = require('ava').default
-const got = require('got')
+const { default: got } = require('got')
 
 const httpBody = require('..')
 
@@ -62,7 +62,7 @@ test('.urlencoded', async t => {
   })
 
   const { body } = await got.post(url, {
-    form: new URLSearchParams([['foo', 'bar']])
+    form: { foo: 'bar' }
   })
 
   t.is(body, 'foo=bar')
